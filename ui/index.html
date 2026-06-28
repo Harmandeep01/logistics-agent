@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Logistics Intelligence Agent</title>
+    
+    <!-- Tailwind Engine Configuration -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Segregated External Stylesheet Reference -->
+    <link rel="stylesheet" href="style.css"/>
+    
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-bright": "#f7f9fb",
+                "primary-container": "#0077b6",
+                "secondary-container": "#9cecfb",
+                "on-secondary-container": "#016d7a",
+                "outline": "#707881",
+                "surface-container-high": "#e6e8ea",
+                "on-surface-variant": "#404850",
+                "primary": "#005d90",
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface-bright flex flex-col h-screen overflow-hidden">
+
+    <!-- Header Frame -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-[0px_4px_12px_rgba(0,119,182,0.05)] w-full">
+        <div class="flex justify-between items-center w-full px-6 py-3 max-w-[800px] mx-auto">
+            <div class="text-[20px] leading-[28px] font-semibold text-primary">Logistics Intelligence Agent</div>
+            <div class="flex gap-4 items-center">
+                <div class="text-xs font-mono text-outline font-semibold bg-surface-container-high px-2 py-1 rounded" id="manifestNo">AGT-2026-0000</div>
+                <button id="themeToggle" class="material-symbols-outlined text-on-surface-variant hover:bg-black/5 p-2 rounded-full active:scale-95 transition-all">light_mode</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Output Monitor Stream -->
+    <main id="messages" class="flex-grow overflow-y-auto chat-scrollbar px-4 md:px-6 pt-10 pb-36 max-w-[800px] mx-auto w-full flex flex-col">
+        
+        <!-- Master Landing UI Container -->
+        <div id="emptyState" class="w-full flex flex-col items-center">
+            <div class="flex flex-col items-center text-center mb-10 mt-8">
+                <div class="w-20 h-20 bg-secondary-container rounded-full flex items-center justify-center mb-4 shadow-sm">
+                    <span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+                </div>
+                <h1 class="text-[32px] leading-[40px] font-semibold text-[#191c1e] mb-1">Logistics Intelligence Agent</h1>
+                <p class="text-[16px] text-on-surface-variant max-w-md">Live-tethered pipeline agent specializing in cross-border fulfillment telemetry and system policy validation.</p>
+            </div>
+
+            <!-- Predefined Policy Prompt Configurations -->
+            <div id="suggestionsContainer" class="flex flex-wrap gap-2 mb-4 justify-center w-full max-w-xl">
+                <button onclick="sendSuggestion(this)" class="px-4 py-2 bg-secondary-container text-on-secondary-container text-[12px] font-bold uppercase tracking-wide rounded-lg hover:bg-[#94ccff] transition-colors active:scale-95 shadow-sm flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[16px]">menu_book</span>
+                    What are Cargo Damage Policies?
+                </button>
+                <button onclick="sendSuggestion(this)" class="px-4 py-2 bg-secondary-container text-on-secondary-container text-[12px] font-bold uppercase tracking-wide rounded-lg hover:bg-[#94ccff] transition-colors active:scale-95 shadow-sm flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[16px]">schedule</span>
+                    What Are Shipment Delay Policies?
+                </button>
+                <button onclick="sendSuggestion(this)" class="px-4 py-2 bg-secondary-container text-on-secondary-container text-[12px] font-bold uppercase tracking-wide rounded-lg hover:bg-[#94ccff] transition-colors active:scale-95 shadow-sm flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[16px]">gavel</span>
+                    What Liability Limits?
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Bottom Input Integration Dock -->
+    <div class="fixed bottom-0 left-0 w-full z-40 bg-gradient-to-t from-surface-bright via-surface-bright/90 to-transparent pt-8">
+        <div class="max-w-[800px] mx-auto px-4 md:px-6 pb-4">
+            <!-- Core Interactive Field -->
+            <div class="relative flex items-center bg-white border border-secondary-container rounded-xl shadow-[0px_4px_12px_rgba(0,119,182,0.05)] p-2 focus-within:ring-2 focus-within:ring-primary/20 focus-within:border-primary transition-all">
+                <input class="flex-grow bg-transparent border-none focus:ring-0 text-[16px] text-[#191c1e] px-3 py-2 outline-none" id="userInput" placeholder="Ask about shipments, claims, or liability limits..." type="text" autocomplete="off"/>
+                <button id="sendBtn" class="bg-primary-container text-white rounded-lg p-2 flex items-center justify-center hover:bg-primary transition-all active:scale-95 disabled:opacity-50" onclick="handleSend()">
+                    <span class="material-symbols-outlined">send</span>
+                </button>
+            </div>
+            <p class="text-center mt-3 text-[10px] font-bold text-outline uppercase tracking-[0.05em] opacity-50">Active Thread Connection Secured</p>
+        </div>
+    </div>
+
+    <!-- Script Injection Layer -->
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+SHIPPING DELAY POLICY
+
+Section 1: Standard Transit Times
+Ocean freight shipments typically take 25-35 days from origin port to destination port,
+depending on the trade lane. Asia-to-Europe routes average 30 days. Asia-to-North America
+routes average 18-22 days via Pacific routes.
+
+Section 2: Delay Notification
+If a shipment is delayed by more than 48 hours beyond the estimated arrival date, the
+logistics coordinator must notify the customer within 4 business hours of detecting the delay.
+Notifications must include: new estimated arrival date, reason for delay, and any corrective
+action being taken.
+
+Section 3: Compensation for Delays
+Customers with a Premium service contract are entitled to a 10% rebate on freight charges
+if a shipment is delayed by more than 5 days beyond the contracted delivery window, provided
+the delay was not caused by customs holds, weather events, or force majeure.
+
+Section 4: Customs Holds
+Customs holds are not covered under standard delay compensation. If a shipment is held at
+customs for documentation issues, the responsibility lies with the shipper to provide
+corrected documentation within 72 hours, or additional storage fees will apply at the
+prevailing port rate.
+
+Section 5: Force Majeure
+Force majeure events include but are not limited to: extreme weather, port strikes,
+political unrest, and pandemics. Shipments delayed due to force majeure are not eligible
+for delay compensation, but customers will receive priority rebooking on the next available
+vessel at no additional cost.
